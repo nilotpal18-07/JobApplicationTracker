@@ -1,0 +1,36 @@
+# Build
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.pdb
+*.userprefs
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.scc
+*.suo
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# User-specific and secrets (never commit credentials)
+appsettings.json
+appsettings.Development.json
+appsettings.*.json
+!appsettings.example.json
+secrets.json
+*.pfx
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.rsuser
+.DS_Store
+Thumbs.db

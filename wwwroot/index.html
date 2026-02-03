@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <h1>Job Application Tracker</h1>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#dashboard" class="nav-link active" data-section="dashboard">Dashboard</a></li>
+        <li><a href="#applications" class="nav-link" data-section="applications">Applications</a></li>
+        <li><a href="#analytics" class="nav-link" data-section="analytics">Analytics</a></li>
+        <li><a href="/swagger" class="nav-link" target="_blank">API Docs</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main">
+    <section id="dashboard-section" class="content-section active">
+      <h2 class="section-heading">Dashboard</h2>
+      <section class="stats-dashboard" id="stats-dashboard">
+        <h3 class="stats-heading">Application Insights</h3>
+        <div class="stats-grid" id="stats-grid">
+          <p class="applications-loading">Loading stats…</p>
+        </div>
+      </section>
+      <section class="chat-section">
+        <h3 class="stats-heading">Job Application Assistant</h3>
+        <div class="chat-container">
+          <div class="chat-log" id="chat-log" aria-live="polite"></div>
+          <div class="chat-input-area">
+            <textarea id="chat-input" class="chat-input" rows="2" placeholder="Ask about job applications, statuses, or tips…" aria-label="Message"></textarea>
+            <button type="button" class="btn btn-primary chat-submit" id="chat-submit" aria-label="Send">Send</button>
+          </div>
+        </div>
+      </section>
+    </section>
+    
+    <section id="applications-section" class="content-section">
+      <div class="section-header">
+        <h2 class="section-heading">Job Applications</h2>
+        <button type="button" class="btn btn-primary" id="add-application-btn">Add New Application</button>
+      </div>
+      <div id="job-applications-container">
+        <p class="applications-loading">Loading…</p>
+      </div>
+    </section>
+    
+    <section id="analytics-section" class="content-section">
+      <h2 class="section-heading">Analytics</h2>
+      <section class="stats-dashboard" id="analytics-stats">
+        <h3 class="stats-heading">Detailed Statistics</h3>
+        <div class="stats-grid" id="analytics-grid">
+          <p class="applications-loading">Loading analytics…</p>
+        </div>
+      </section>
+      <section class="chart-section">
+        <h3 class="stats-heading">Graphical Statistics</h3>
+        <div class="chart-wrapper">
+          <canvas id="analyticsChart"></canvas>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Job Application Tracker — built with .NET 8</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
